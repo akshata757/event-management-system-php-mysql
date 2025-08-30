@@ -1,0 +1,4 @@
+Event Management System — PHP & MySQL
+• Built a full-stack CRUD web app on XAMPP to create/manage events and attendee registrations; integrated MySQL with an importable SQL dump for one-click setup.
+• Implemented admin authentication and a simple dashboard; organized modular PHP pages and SQL schema for maintainability.
+• Documented installation/usage and prepared a GitHub README; used Git for version control and structured .gitignore for a clean repository.
